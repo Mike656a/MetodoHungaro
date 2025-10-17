@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Método Húngaro</title>
+  <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+</head>
+<body>
+  <div class="background">
+    <img src="assets/juancho.jpg" alt="pintor" class="painter">
+    <div class="yellow-line" id="yellowLine"></div>
+  </div>
+
+  <div class="container">
+    <header>
+      <h1><span class="blue"></span> CALCULADORA HÚNGARA</h1>
+      <p>Calculale we</p>
+    </header>
+
+    <main>
+      <div class="matrix-config">
+  <label for="matrixSize">Tamaño de la matriz:</label>
+  <select id="matrixSize">
+    <option value="2">2x2</option>
+    <option value="3" selected>3x3</option>
+    <option value="4">4x4</option>
+  </select>
+  <button id="generateMatrix">Generar</button>
+</div>
+
+<!-- 👇 aquí se dibuja la tabla -->
+<div id="matrixContainer" class="matrix-container"></div>
+
+<div class="actions">
+  <button id="solveBtn">Resolver</button>
+</div>
+
+      <div id="stepsSection" class="hidden">
+        <div id="stepContent"></div>
+        <div class="controls">
+          <button id="prevStep">⏪ Anterior</button>
+          <button id="nextStep">⏩ Siguiente</button>
+        </div>
+      </div>
+
+      <div id="finalResult" class="hidden">
+        <h2>Resultado Final</h2>
+        <p id="assignments"></p>
+        <p id="cost"></p>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
